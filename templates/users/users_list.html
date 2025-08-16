@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <title>Сотрудники</title>
+</head>
+<body>
+    <h1>Список сотрудников</h1>
+    <ul>
+        {% for user in users %}
+            <li>{{ users.title }} - {{ users.location }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

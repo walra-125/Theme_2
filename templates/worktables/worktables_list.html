@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <title>Список рабочих мест</title>
+</head>
+<body>
+    <h1>Список рабочих мест</h1>
+    <ul>
+        {% for worktable in worktables %}
+            <li>{{ worktables.title }} - {{ worktables.location }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
